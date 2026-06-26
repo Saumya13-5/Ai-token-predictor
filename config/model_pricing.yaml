@@ -1,0 +1,24 @@
+models:
+  - name: gpt-4o-mini
+    input_price_per_1k: 0.00015
+    output_price_per_1k: 0.0006
+    encoding: o200k_base
+    context_window: 128000
+
+  - name: gpt-4o
+    input_price_per_1k: 0.005
+    output_price_per_1k: 0.015
+    encoding: o200k_base
+    context_window: 128000
+
+  - name: claude-3-haiku
+    input_price_per_1k: 0.00025
+    output_price_per_1k: 0.00125
+    encoding: cl100k_base   # approximate; Claude tokenizer not publicly available
+    context_window: 200000
+
+  - name: claude-3-sonnet
+    input_price_per_1k: 0.003
+    output_price_per_1k: 0.015
+    encoding: cl100k_base   # approximate
+    context_window: 200000

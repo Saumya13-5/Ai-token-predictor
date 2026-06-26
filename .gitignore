@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .vscode/
+# Python build artifacts
+*.egg-info/
+build/
+dist/
